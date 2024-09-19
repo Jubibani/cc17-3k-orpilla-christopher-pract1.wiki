@@ -1,4 +1,3 @@
-# cc17-3k-orpilla-christopher-pract1 documentation
 let’s make it simple, let’s follow this template given from the activity and design it as we code.
 
 ![image](https://github.com/user-attachments/assets/85b11f2c-61a1-4961-b24b-933bbe6a2d17)
